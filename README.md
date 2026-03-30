@@ -1,0 +1,1 @@
+This is a sample redirect to Whatsapp HTML coding with simple css coding for a Facebook page that urges user to provide our website. This can be helpful for those who cannot purchase domain (Students / learners) and want to start their business via FB boosting / any other marketing technic
